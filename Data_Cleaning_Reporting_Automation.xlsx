@@ -1,0 +1,151 @@
+OrderID,CustomerName,Email,Region,Product,Category,Quantity,UnitPrice,OrderDate,Status
+1102,Liam O'Connor,liam.oconnor@yahoo.com,north,LED Desk Lamp,Electronics,3,24.99,06/29/25,Completed
+1090,sofia rossi,sofia.rossi@outlook.com,SOUTH,Standing Desk,Furniture,,249.0,02-May-2025,Pending
+1139,  Alex Kim,alex.kim@outlook.com,,LED Desk Lamp,Electronics,,24.99,06/22/25,cancelled 
+1037,olivia garcia,olivia.garcia@yahoo.com,Central,Wireless Mouse,Electronics,5,19.99,18-Jun-2025,COMPLETE
+1062,olivia garcia,olivia.garcia@company.co,,Office Chair,Furniture,4,129.5,06/11/2025,Cancelled
+1134,  ryan clark,ryan.clark@outlook.com,,LED Desk Lamp,Electronics,5,24.99,02/26/2025,pending
+1022,  Noah Brown,noah.brown@yahoo.com,SOUTH,Standing Desk,Furniture,5,249.0,04/19/2025,pending
+1101,  Alex Kim,alex.kim@company.co,SOUTH,Notebook Set,Stationery,5,,01/01/25,Pending
+1049,  ryan clark,ryan.clark@yahoo.com,,Notebook Set,Stationery,4,,03/27/25,cancelled 
+1064,priya patel,priya.patel@yahoo.com,SOUTH,Sticky Notes,Stationery,4,,2025-03-05,Pending
+1056,MARY JONES,mary.jones@outlook.com,N/A,Ballpoint Pens (12pk),Stationery,5,4.2,01-Feb-2025,pending
+1068,sara ahmed ,sara.ahmed@yahoo.com,Central,Office Chair,Furniture,2,129.5,04/09/2025,Cancelled
+1129,emma wilson,emma.wilson@gmail.com,Central,Notebook Set,Stationery,2,6.75,03/07/25,COMPLETE
+1109,james taylor,james.taylor@gmail.com,,Filing Cabinet,Furniture,1,89.0,15-Apr-2025,COMPLETE
+1041,emma wilson,emma.wilson@outlook.com,,Sticky Notes,Stationery,,3.1,2025-06-17,Cancelled
+1014,ethan walker,ethan.walker@gmail.com,Central,Bluetooth Speaker,Electronics,3,39.99,02/05/25,Completed
+1122,  Alex Kim,alex.kim@company.co,Central,Webcam HD,Electronics,3,45.5,2025-04-23,pending
+1121,sofia rossi,sofia.rossi@gmail.com,,Bluetooth Speaker,Electronics,4,39.99,06/16/2025,Pending
+1065,  ryan clark,ryan.clark@company.co,west ,Sticky Notes,Stationery,5,3.1,04/24/25,cancelled 
+1118,sara ahmed ,sara.ahmed@company.co,,Sticky Notes,Stationery,3,3.1,14-Mar-2025,cancelled 
+1039,ethan walker,ethan.walker@yahoo.com,,Office Chair,Furniture,1,129.5,2025-05-25,Completed
+1018,emma wilson,emma.wilson@outlook.com,north,Standing Desk,Furniture,5,249.0,2025-05-10,cancelled 
+1081,MARY JONES,mary.jones@gmail.com,Central,LED Desk Lamp,Electronics,1,24.99,2025-03-19,cancelled 
+1021,priya patel,priya.patel@company.co,Central,Office Chair,Furniture,1,129.5,01/18/2025,completed
+1128,olivia garcia,olivia.garcia@yahoo.com,N/A,Notebook Set,Stationery,2,6.75,06/06/25,pending
+1092,sara ahmed ,sara.ahmed@company.co,north,Sticky Notes,Stationery,,3.1,02/19/2025,Cancelled
+1045,james taylor,james.taylor@gmail.com, East,Notebook Set,Stationery,,6.75,06/30/25,pending
+1140,MARY JONES,mary.jones@outlook.com,,Bluetooth Speaker,Electronics,1,39.99,02/01/25,COMPLETE
+1111,emma wilson,emma.wilson@company.co,north,Ballpoint Pens (12pk),Stationery,3,4.2,2025-04-14,Cancelled
+1044,MARY JONES,mary.jones@yahoo.com,N/A,Bluetooth Speaker,Electronics,,39.99,01-Jan-2025,cancelled 
+1011,ethan walker,ethan.walker@gmail.com,N/A,Sticky Notes,Stationery,2,3.1,01/15/2025,cancelled 
+1006,olivia garcia,olivia.garcia@outlook.com, East,Wireless Mouse,Electronics,,19.99,02/01/25,Completed
+1060,  Noah Brown,noah.brown@yahoo.com,west ,Notebook Set,Stationery,,6.75,12-May-2025,Completed
+1052,MIA NGUYEN,mia.nguyen@gmail.com,north,Standing Desk,Furniture,3,249.0,13-Apr-2025,Completed
+1096,olivia garcia,olivia.garcia@company.co, East,Filing Cabinet,Furniture,4,89.0,2025-02-17,COMPLETE
+1053,ethan walker,ethan.walker@company.co, East,Notebook Set,Stationery,5,6.75,2025-03-09,Completed
+1136,john smith,john.smith@company.co,Central,Ballpoint Pens (12pk),Stationery,,4.2,17-Mar-2025,Cancelled
+1131,olivia garcia,olivia.garcia@company.co, East,Bluetooth Speaker,Electronics,,39.99,03/19/2025,Pending
+1132,MARY JONES,mary.jones@company.co,SOUTH,Bluetooth Speaker,Electronics,5,39.99,17-Mar-2025,Completed
+1075,sara ahmed ,sara.ahmed@gmail.com, East,Bluetooth Speaker,Electronics,3,39.99,18-Apr-2025,cancelled 
+1094,Liam O'Connor,liam.oconnor@gmail.com,SOUTH,Ballpoint Pens (12pk),Stationery,2,4.2,05/17/2025,COMPLETE
+1079,  ryan clark,ryan.clark@gmail.com, East,Notebook Set,Stationery,5,6.75,01/30/2025,COMPLETE
+1087,MIA NGUYEN,mia.nguyen@outlook.com, East,Notebook Set,Stationery,4,6.75,08-Mar-2025,COMPLETE
+1020,olivia garcia,olivia.garcia@gmail.com, East,Filing Cabinet,Furniture,1,89.0,03-Apr-2025,completed
+1063,emma wilson,emma.wilson@company.co,west ,LED Desk Lamp,Electronics,2,24.99,2025-01-02,cancelled 
+1086,priya patel,priya.patel@company.co,,Filing Cabinet,Furniture,5,89.0,08-Apr-2025,Completed
+1119,MIA NGUYEN,mia.nguyen@outlook.com,SOUTH,Filing Cabinet,Furniture,5,89.0,03/27/25,Pending
+1069,MARY JONES,mary.jones@company.co,west ,Bluetooth Speaker,Electronics,3,39.99,2025-04-17,completed
+1133,Liam O'Connor,liam.oconnor@outlook.com,north,Webcam HD,Electronics,,45.5,01/13/25,cancelled 
+1130,ethan walker,ethan.walker@outlook.com,,Filing Cabinet,Furniture,3,89.0,2025-02-10,Pending
+1055,Liam O'Connor,liam.oconnor@company.co,north,Bluetooth Speaker,Electronics,1,39.99,05/18/2025,COMPLETE
+1058,james taylor,james.taylor@outlook.com,west ,Notebook Set,Stationery,5,6.75,2025-04-14,COMPLETE
+1066,ethan walker,ethan.walker@company.co,SOUTH,Filing Cabinet,Furniture,4,89.0,05-Mar-2025,cancelled 
+1038,james taylor,james.taylor@outlook.com,N/A,Ballpoint Pens (12pk),Stationery,2,4.2,03-Feb-2025,Pending
+1060,  Noah Brown,noah.brown@yahoo.com,west ,Notebook Set,Stationery,,6.75,12-May-2025,Completed
+1024,priya patel,priya.patel@gmail.com,north,Ballpoint Pens (12pk),Stationery,1,4.2,02/28/2025,Completed
+1050,Liam O'Connor,liam.oconnor@company.co,SOUTH,Office Chair,Furniture,4,129.5,05/01/2025,completed
+1029,sofia rossi,sofia.rossi@company.co, East,Office Chair,Furniture,2,129.5,05/18/25,completed
+1091,sara ahmed ,sara.ahmed@yahoo.com,N/A,Filing Cabinet,Furniture,3,89.0,2025-03-01,Cancelled
+1028,emma wilson,emma.wilson@company.co,,Wireless Mouse,Electronics,,19.99,2025-06-15,Completed
+1116,  Noah Brown,noah.brown@yahoo.com,N/A,Standing Desk,Furniture,4,249.0,05/01/2025,Pending
+1112,DAVID LEE,david.lee@gmail.com,north,LED Desk Lamp,Electronics,5,24.99,05/08/25,cancelled 
+1067,james taylor,james.taylor@outlook.com,SOUTH,Standing Desk,Furniture,4,,03/15/2025,COMPLETE
+1054,sara ahmed ,sara.ahmed@yahoo.com,N/A,Ballpoint Pens (12pk),Stationery,4,4.2,2025-05-11,Pending
+1074,  Alex Kim,alex.kim@company.co,,Filing Cabinet,Furniture,2,,08-Apr-2025,completed
+1098,  ryan clark,ryan.clark@yahoo.com,Central,Standing Desk,Furniture,1,249.0,01/31/25,pending
+1034,Liam O'Connor,liam.oconnor@gmail.com,SOUTH,Wireless Mouse,Electronics,5,19.99,16-Jan-2025,Completed
+1084,DAVID LEE,david.lee@company.co,SOUTH,Sticky Notes,Stationery,,3.1,05/18/25,Pending
+1099,  ryan clark,ryan.clark@gmail.com,Central,Bluetooth Speaker,Electronics,4,39.99,03/18/25,COMPLETE
+1042,ethan walker,ethan.walker@outlook.com,N/A,Office Chair,Furniture,2,129.5,01/28/2025,COMPLETE
+1121,sofia rossi,sofia.rossi@gmail.com,,Bluetooth Speaker,Electronics,4,39.99,06/16/2025,Pending
+1113,priya patel,priya.patel@gmail.com, East,Sticky Notes,Stationery,2,3.1,04/23/25,Completed
+1002,james taylor,james.taylor@yahoo.com,N/A,Sticky Notes,Stationery,1,3.1,2025-01-09,Completed
+1080,olivia garcia,olivia.garcia@yahoo.com,north,Standing Desk,Furniture,5,249.0,04/07/25,Cancelled
+1004,olivia garcia,olivia.garcia@outlook.com, East,Wireless Mouse,Electronics,,19.99,06/28/25,COMPLETE
+1015,MIA NGUYEN,mia.nguyen@gmail.com,north,Notebook Set,Stationery,,6.75,06/24/25,pending
+1023,sofia rossi,sofia.rossi@yahoo.com, East,Bluetooth Speaker,Electronics,,39.99,04/23/25,Completed
+1033,DAVID LEE,david.lee@yahoo.com, East,Filing Cabinet,Furniture,3,89.0,05/23/25,completed
+1115,MARY JONES,mary.jones@outlook.com,SOUTH,Office Chair,Furniture,4,129.5,06/15/2025,Pending
+1135,james taylor,james.taylor@company.co,,Notebook Set,Stationery,,6.75,2025-06-10,COMPLETE
+1104,james taylor,james.taylor@outlook.com,SOUTH,Standing Desk,Furniture,,249.0,01/16/2025,cancelled 
+1120,MIA NGUYEN,mia.nguyen@company.co,SOUTH,LED Desk Lamp,Electronics,5,24.99,2025-04-16,COMPLETE
+1001,james taylor,james.taylor@gmail.com,north,Wireless Mouse,Electronics,,19.99,02/27/2025,Cancelled
+1137,  Alex Kim,alex.kim@yahoo.com,SOUTH,Notebook Set,Stationery,,6.75,04-Apr-2025,cancelled 
+1019,MIA NGUYEN,mia.nguyen@gmail.com,N/A,Sticky Notes,Stationery,5,3.1,04/06/2025,pending
+1097,MARY JONES,mary.jones@yahoo.com,,Office Chair,Furniture,4,129.5,2025-05-28,completed
+1096,olivia garcia,olivia.garcia@company.co, East,Filing Cabinet,Furniture,4,89.0,2025-02-17,COMPLETE
+1103,ethan walker,ethan.walker@yahoo.com, East,Webcam HD,Electronics,,45.5,02/20/25,Completed
+1076,emma wilson,emma.wilson@gmail.com,north,Sticky Notes,Stationery,1,3.1,03/31/2025,Cancelled
+1093,Liam O'Connor,liam.oconnor@yahoo.com,N/A,Webcam HD,Electronics,,45.5,2025-03-14,cancelled 
+1071,sara ahmed ,sara.ahmed@yahoo.com, East,Bluetooth Speaker,Electronics,,39.99,04/18/2025,Pending
+1009,james taylor,james.taylor@gmail.com,,Ballpoint Pens (12pk),Stationery,2,4.2,23-Feb-2025,Cancelled
+1027,  ryan clark,ryan.clark@company.co,west ,LED Desk Lamp,Electronics,1,24.99,21-Apr-2025,Pending
+1073,MIA NGUYEN,mia.nguyen@company.co,west ,Notebook Set,Stationery,5,6.75,2025-04-11,Completed
+1017,james taylor,james.taylor@yahoo.com,Central,Standing Desk,Furniture,,249.0,29-Jan-2025,Pending
+1032,emma wilson,emma.wilson@gmail.com,west ,LED Desk Lamp,Electronics,,24.99,01/16/2025,Pending
+1043,olivia garcia,olivia.garcia@gmail.com,SOUTH,Ballpoint Pens (12pk),Stationery,2,4.2,03/09/25,COMPLETE
+1007,MIA NGUYEN,mia.nguyen@yahoo.com,N/A,Webcam HD,Electronics,,45.5,2025-02-19,Completed
+1003,priya patel,priya.patel@company.co,Central,Webcam HD,Electronics,1,45.5,06/16/25,completed
+1077,  ryan clark,ryan.clark@gmail.com,N/A,Wireless Mouse,Electronics,,,03/05/2025,cancelled 
+1082,sara ahmed ,sara.ahmed@company.co,Central,Bluetooth Speaker,Electronics,,39.99,10-May-2025,Completed
+1114,james taylor,james.taylor@company.co,Central,LED Desk Lamp,Electronics,,24.99,2025-05-22,pending
+1124,sara ahmed ,sara.ahmed@company.co,Central,Bluetooth Speaker,Electronics,,39.99,03/26/25,COMPLETE
+1085,MIA NGUYEN,mia.nguyen@company.co,N/A,Webcam HD,Electronics,3,45.5,2025-03-04,COMPLETE
+1007,MIA NGUYEN,mia.nguyen@yahoo.com,N/A,Webcam HD,Electronics,,45.5,2025-02-19,Completed
+1059,priya patel,priya.patel@yahoo.com,west ,Webcam HD,Electronics,5,45.5,04/30/25,Pending
+1106,Liam O'Connor,liam.oconnor@outlook.com,Central,Sticky Notes,Stationery,4,3.1,2025-06-03,Pending
+1016,DAVID LEE,david.lee@gmail.com,west ,Webcam HD,Electronics,4,45.5,2025-05-22,Cancelled
+1098,  ryan clark,ryan.clark@yahoo.com,Central,Standing Desk,Furniture,1,249.0,01/31/25,pending
+1084,DAVID LEE,david.lee@company.co,SOUTH,Sticky Notes,Stationery,,3.1,05/18/25,Pending
+1051,sara ahmed ,sara.ahmed@outlook.com, East,LED Desk Lamp,Electronics,2,,02/19/25,COMPLETE
+1008,  ryan clark,ryan.clark@company.co, East,Office Chair,Furniture,,129.5,01/26/25,COMPLETE
+1046,MARY JONES,mary.jones@yahoo.com,north,Notebook Set,Stationery,5,,04/05/2025,Pending
+1083,MIA NGUYEN,mia.nguyen@yahoo.com,west ,Office Chair,Furniture,4,129.5,06/12/25,Cancelled
+1070,DAVID LEE,david.lee@gmail.com,,Webcam HD,Electronics,,,05/28/25,Pending
+1125,MIA NGUYEN,mia.nguyen@gmail.com,Central,Wireless Mouse,Electronics,5,,11-Jun-2025,completed
+1088,  Noah Brown,noah.brown@yahoo.com,north,Sticky Notes,Stationery,2,3.1,04/15/25,pending
+1013,DAVID LEE,david.lee@company.co,N/A,Filing Cabinet,Furniture,2,89.0,05-Mar-2025,Cancelled
+1047,john smith,john.smith@yahoo.com, East,Ballpoint Pens (12pk),Stationery,,4.2,11-Jan-2025,completed
+1110,MIA NGUYEN,mia.nguyen@gmail.com,SOUTH,Ballpoint Pens (12pk),Stationery,4,4.2,03/15/25,cancelled 
+1031,john smith,john.smith@company.co,N/A,Sticky Notes,Stationery,,,01/24/2025,completed
+1123,john smith,john.smith@outlook.com,N/A,Notebook Set,Stationery,4,6.75,2025-02-09,Pending
+1057,james taylor,james.taylor@company.co,west ,Ballpoint Pens (12pk),Stationery,4,4.2,05/22/2025,completed
+1028,emma wilson,emma.wilson@company.co,,Wireless Mouse,Electronics,,19.99,2025-06-15,Completed
+1048,james taylor,james.taylor@yahoo.com,north,Ballpoint Pens (12pk),Stationery,,4.2,04/15/2025,completed
+1089,sofia rossi,sofia.rossi@company.co,west ,Filing Cabinet,Furniture,4,89.0,24-Jan-2025,completed
+1005,  Alex Kim,alex.kim@outlook.com,SOUTH,Ballpoint Pens (12pk),Stationery,1,4.2,25-Jan-2025,cancelled 
+1072,Liam O'Connor,liam.oconnor@yahoo.com,west ,Filing Cabinet,Furniture,1,89.0,06/21/25,Cancelled
+1017,james taylor,james.taylor@yahoo.com,Central,Standing Desk,Furniture,,249.0,29-Jan-2025,Pending
+1126,DAVID LEE,david.lee@outlook.com,north,Office Chair,Furniture,4,129.5,2025-03-18,Completed
+1026,Liam O'Connor,liam.oconnor@company.co,N/A,Filing Cabinet,Furniture,2,89.0,05/27/25,completed
+1107,olivia garcia,olivia.garcia@outlook.com, East,Wireless Mouse,Electronics,1,19.99,2025-06-22,cancelled 
+1040,  Noah Brown,noah.brown@yahoo.com, East,Notebook Set,Stationery,3,6.75,04-Mar-2025,COMPLETE
+1108,olivia garcia,olivia.garcia@company.co,north,Notebook Set,Stationery,4,6.75,24-Apr-2025,completed
+1095,john smith,john.smith@gmail.com,Central,Standing Desk,Furniture,,249.0,06/13/25,Completed
+1117,DAVID LEE,david.lee@company.co,SOUTH,Webcam HD,Electronics,5,45.5,2025-02-04,COMPLETE
+1100,olivia garcia,olivia.garcia@gmail.com,N/A,Office Chair,Furniture,,129.5,24-Feb-2025,Cancelled
+1035,olivia garcia,olivia.garcia@yahoo.com,west ,Sticky Notes,Stationery,,3.1,2025-01-15,cancelled 
+1138,Liam O'Connor,liam.oconnor@gmail.com,,Filing Cabinet,Furniture,,89.0,2025-03-28,Pending
+1061,james taylor,james.taylor@company.co, East,LED Desk Lamp,Electronics,,24.99,2025-01-07,completed
+1025,sofia rossi,sofia.rossi@yahoo.com,N/A,Wireless Mouse,Electronics,2,,09-Jan-2025,Completed
+1057,james taylor,james.taylor@company.co,west ,Ballpoint Pens (12pk),Stationery,4,4.2,05/22/2025,completed
+1127,  ryan clark,ryan.clark@company.co,north,Standing Desk,Furniture,3,249.0,02/07/2025,pending
+1119,MIA NGUYEN,mia.nguyen@outlook.com,SOUTH,Filing Cabinet,Furniture,5,89.0,03/27/25,Pending
+1010,olivia garcia,olivia.garcia@outlook.com,N/A,Notebook Set,Stationery,5,6.75,02/11/25,Pending
+1012,  ryan clark,ryan.clark@company.co, East,Bluetooth Speaker,Electronics,3,,26-May-2025,completed
+1036,MARY JONES,mary.jones@yahoo.com,Central,Office Chair,Furniture,,129.5,2025-04-14,pending
+1030,  Alex Kim,alex.kim@gmail.com, East,Filing Cabinet,Furniture,2,89.0,01/20/25,cancelled 
+1105,olivia garcia,olivia.garcia@company.co,N/A,Webcam HD,Electronics,3,45.5,30-Apr-2025,Cancelled
+1078,olivia garcia,olivia.garcia@outlook.com,SOUTH,LED Desk Lamp,Electronics,2,24.99,01/30/2025,Pending
